@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Uploaded files (local storage)
+uploads/
+
+# Firebase service account key
+serviceAccountKey.json
+
+# Build output
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
